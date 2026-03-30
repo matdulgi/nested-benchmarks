@@ -6,6 +6,9 @@ nested/
 # Build artifacts
 target/
 
+# IDE
+.idea/
+
 # OS files
 .DS_Store
 
