@@ -1,0 +1,33 @@
+{
+  "dataDir": "data/nested",
+  "resultDir": "results",
+  "visualization": {
+    "xAxisModes": ["depth", "numRows", "arrayLength"],
+    "hideDeserializingTime": true,
+//    "useFineGrainedProcessingTime": true,
+    "logScaleAxes": ["depth", "numRows", "arrayLength"],
+    "excludeTasks": ["Arrow"],
+//    "excludeTasks": ["Json", "Arrow"],
+//    "filterByNumRows": 10000,
+    "filterByNumRows": 100000,
+    "filterByDepth": 4,
+    "filterByArrayLength": 100
+  },
+  "dataGenerator": {
+    "numCores": 1,
+//    "numRowsList": [1000, 10000, 100000],
+    "numRowsList": [1000],
+//    "numRowsList": [10000],
+//    "numRowsList": [1000, 10000],
+//    "numRowsList": [100000],
+//    "numRowsList": [10000, 100000],
+//    "depths": ["depth1", "depth2", "depth3", "depth4"],
+//    "depths": ["depth1", "depth2", "depth3"],
+    "depths": ["depth4"],
+//      "depths": ["depth2", "depth3"],
+//    "widths": ["narrow", "outer_wide", "inner_wide", "both_wide"],
+    "arrayLengths": [1, 10, 100],
+    "arrayLengths": [1, 10],
+    "chunkSize": 10000
+  }
+}
