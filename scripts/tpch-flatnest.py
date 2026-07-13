@@ -2,10 +2,8 @@ from pyspark.sql import SparkSession
 from pyspark.sql.functions import col, collect_list, struct
 from pyspark.sql.types import *
 
-# input_dir = "/Users/yura/data/tpch"
 sf=1
 input_dir = f"/tmp/data/tpch/{sf}/"
-# output_dir = "/Users/yura/data/tpch-nested"
 output_dir = f"/tmp/data/tpch-flatnested/{sf}/"
 
 spark = SparkSession.builder \
